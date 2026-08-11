@@ -1,3 +1,8 @@
+<?php
+ include('conexion..php');
+?>
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -31,5 +36,22 @@
         <h6>⏩este es un button</h6>
         <button type="submit">Enviar</button>   
     </div>
+    
+    <h6>⏩Haz clic en el siguiente enlace para ir a la página de productos:</h6>
+    <a href="productos.php">Ir a la página de productos...</a>
+    <style>
+        a {
+            text-decoration: none;
+            color: #f83838;
+            font-size: 18px;
+            transition: background-color 0.5s ease;
+        }
+
+        a:hover {
+            box-shadow: 0 0 10px #f83838;
+            color: #fff;
+        }       
+    </style>
+
 </body>
 </html>

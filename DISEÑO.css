@@ -45,7 +45,7 @@ h6{
 }
 
 button{
-    width: 10%;
+    width: 100%;
     padding: 8px;
     margin: 10px 0;
     box-shadow: 0 0 8px #00b3ff;
@@ -74,3 +74,4 @@ button:hover {
 .contenedor1{
     background-color: #5f92e3;
 }
+
